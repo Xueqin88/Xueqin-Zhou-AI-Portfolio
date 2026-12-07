@@ -36,10 +36,7 @@ metadata pre-filter, then TF-IDF retrieval.
 
 ## Learning Outcomes
 
-I learned how retrieval works in practice, not just in theory. I learned that the order of
-steps matters: filtering first gives better answers than searching first. I also learned
-how to test my own work with questions I wrote myself, and how to fix errors I found by
-reading the results.
+Through this project, I learned that building an AI assistant involves more than just finding information in a knowledge base. Testing different questions helped me understand that the assistant does not always give the right answer, even when the information is available. I also learned that sending a question to a person is sometimes necessary, but doing it too often can make the assistant less useful. This project gave me a better understanding of the challenges involved in building and testing a real AI assistant.
 
 ## Requirements and Dependencies
 
