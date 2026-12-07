@@ -19,7 +19,7 @@ Repository name: **Xueqin-Zhou-AI-Portfolio**
 
 ## Courses
 
-- **ITAI2377, Applied AI.** This is the course for this portfolio. It covers applied AI
+- **ITAI 2377, Data Science Artificial Intelligence.** This is the course for this portfolio. It covers applied AI
   projects, data preprocessing for deep learning, data wrangling, and a final group project.
 
 ## Featured Projects
