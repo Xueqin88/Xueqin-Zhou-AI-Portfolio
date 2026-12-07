@@ -53,9 +53,10 @@ To run the project, open the Jupyter Notebook in Google Colab and run the cells 
 
 ## Sample Data
 
-The sample data is in the data folder:
+Our sample data files are stored in the `data` folder:
 
-- data/shop_kb.csv (167 rows): the shop knowledge base.
-- data/processed_catalog_sample.csv (50 rows): a sample of the processed product catalog.
-- data/processed_queries_sample.csv (50 rows): a sample of processed user questions.
-- results.json: the evaluation results.
+- `shop_kb.csv`: Our shop knowledge base, containing 167 rows.
+- `processed_catalog_sample.csv`: A sample of 50 processed product records.
+- `processed_queries_sample.csv`: A sample of 50 processed customer questions.
+
+The evaluation results are documented in our final report.
