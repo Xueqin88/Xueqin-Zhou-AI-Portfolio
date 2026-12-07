@@ -1,7 +1,6 @@
 # Xueqin Zhou, AI Portfolio
 
-I am Xueqin Zhou, a student in the AI program at Houston Community College.
-This portfolio shows what I learned and built in ITAI2377.
+I am Xueqin Zhou, a student at Houston Community College. This portfolio showcases my projects, learning experiences, and knowledge gained through ITAI 2377 – Data Science Artificial Intelligence.
 
 ## GitHub Repository
 
