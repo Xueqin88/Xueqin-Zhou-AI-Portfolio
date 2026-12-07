@@ -10,11 +10,13 @@ Repository name: **Xueqin-Zhou-AI-Portfolio**
 
 ## Skills
 
-- Python, Jupyter notebooks, and Google Colab
-- Retrieval and RAG: TF-IDF search, metadata filtering, escalation rules
-- Deep learning data preprocessing: images, text, time series, video, and audio
-- Data cleaning: missing values, duplicates, date formats, leakage checks
-- Testing and evaluation: writing test questions, reading results, fixing errors
+- **AI Assistant Development:** Knowledge-base search, information filtering, and result validation
+- **Data Quality Analysis:** Identifying data quality issues and understanding their impact on AI models
+- **Data Preprocessing:** Understanding preprocessing techniques for images, text, time series, video, and audio
+- **AI and Deep Learning Concepts:** Understanding how data preparation supports machine learning and deep learning applications
+- **Testing and Evaluation:** Checking outputs, comparing results, and identifying potential errors
+- **Problem-Solving:** Analyzing project requirements and proposing practical solutions
+- **Technical Communication:** Documenting project methods, explaining results, and presenting technical information
 
 ## Courses
 
