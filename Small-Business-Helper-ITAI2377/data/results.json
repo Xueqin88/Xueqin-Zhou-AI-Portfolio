@@ -1,0 +1,322 @@
+{
+ "quality_retail": {
+  "before": {
+   "rows": 60000.0,
+   "missing_CustomerID_%": 25.09,
+   "missing_Description_%": 0.28,
+   "negative_quantity_%": 2.0,
+   "zero_or_neg_price_%": 0.47,
+   "duplicate_rows_%": 0.14,
+   "price_skewness": 116.67,
+   "price_max": 13541.33,
+   "price_skewness_after_log": NaN
+  },
+  "after": {
+   "rows": 58318.0,
+   "missing_CustomerID_%": 0.0,
+   "missing_Description_%": 0.0,
+   "negative_quantity_%": 0.0,
+   "zero_or_neg_price_%": 0.0,
+   "duplicate_rows_%": 0.0,
+   "price_skewness": 2.11,
+   "price_max": 16.63,
+   "price_skewness_after_log": 0.58
+  }
+ },
+ "quality_text": {
+  "before": {
+   "rows": 3996.0,
+   "missing_or_empty_%": 0.0,
+   "has_placeholder_%": 24.57,
+   "has_uppercase_%": 59.01,
+   "has_punct_%": 49.52,
+   "duplicate_%": 2.7,
+   "vocab_size": 1229.0
+  },
+  "after": {
+   "rows": 3866.0,
+   "missing_or_empty_%": 0.0,
+   "has_placeholder_%": 0.0,
+   "has_uppercase_%": 0.0,
+   "has_punct_%": 0.0,
+   "duplicate_%": 0.0,
+   "vocab_size": 1014.0
+  }
+ },
+ "rf_category_acc": 0.721,
+ "majority_category_acc": 0.224,
+ "importances": {
+  "is_question": 0.013,
+  "neg_sentiment": 0.014,
+  "kw_cancel": 0.028,
+  "query_len": 0.084,
+  "kw_human": 0.094,
+  "has_entity": 0.121,
+  "kw_refund": 0.128,
+  "kw_ship": 0.13,
+  "kw_pay": 0.137,
+  "kw_account": 0.251
+ },
+ "intent": {
+  "Majority baseline": {
+   "accuracy": 0.038,
+   "macro_F1": 0.003
+  },
+  "Keyword rules": {
+   "accuracy": 0.221,
+   "macro_F1": 0.142
+  },
+  "TF-IDF LogReg": {
+   "accuracy": 0.975,
+   "macro_F1": 0.975
+  },
+  "TF-IDF + engineered (ours)": {
+   "accuracy": 0.969,
+   "macro_F1": 0.969
+  }
+ },
+ "examples": [
+  {
+   "query": "what is your return policy?",
+   "intent": "check_refund_policy",
+   "route": "returns",
+   "source": "RET-v2",
+   "score": 0.149,
+   "escalated": false,
+   "escalation_reason": NaN,
+   "conflict_flag": true,
+   "answer": "Here is our current return policy: Items can be returned within 14 days of purchase for a full refund with receipt. Sale items are final sale. Refunds go back to the original payment method in 5-7 business days.  [owner note: conflicting versions found in ['DOC-RETURNS']; newest valid version used]"
+  },
+  {
+   "query": "is the summer sale still on? any discount codes?",
+   "intent": "edit_account",
+   "route": "promotions",
+   "source": "PRM-FALL",
+   "score": 0.216,
+   "escalated": false,
+   "escalation_reason": NaN,
+   "conflict_flag": false,
+   "answer": "Current offer: Fall promotion (current sale): 10% discount on any order over $50 with promo code FALL10, plus free gift wrapping."
+  },
+  {
+   "query": "how much is the white hanging heart t-light holder",
+   "intent": "delivery_period",
+   "route": "products",
+   "source": "PRD-85123A",
+   "score": 0.746,
+   "escalated": false,
+   "escalation_reason": NaN,
+   "conflict_flag": false,
+   "answer": "Product White Hanging Heart T-Light Holder (item 85123A) costs $2.95. It is in our mid-range range."
+  },
+  {
+   "query": "are u open on sunday",
+   "intent": "edit_account",
+   "route": "hours",
+   "source": "HRS-v2",
+   "score": 0.244,
+   "escalated": false,
+   "escalation_reason": NaN,
+   "conflict_flag": false,
+   "answer": "Our hours: We are open Monday to Friday 9am-7pm, Saturday 10am-6pm and Sunday 12pm-5pm. Holiday hours are posted on our website."
+  },
+  {
+   "query": "i want to cancel order {{Order Number}}",
+   "intent": "cancel_order",
+   "route": "orders",
+   "source": "ORD-CANCEL",
+   "score": 0.11,
+   "escalated": false,
+   "escalation_reason": NaN,
+   "conflict_flag": false,
+   "answer": "About your order: To cancel an order: orders can be cancelled free of charge within 2 hours of purchase. After that a cancellation fee of $3 applies if the order has not shipped."
+  },
+  {
+   "query": "wat payment metods do u acept",
+   "intent": "check_payment_methods",
+   "route": "payment",
+   "source": "PAY-v1",
+   "score": 0.129,
+   "escalated": false,
+   "escalation_reason": NaN,
+   "conflict_flag": false,
+   "answer": "Payments: Ways to pay: we accept Visa, Mastercard, American Express, PayPal, Apple Pay and cash in store. We do not accept checks."
+  },
+  {
+   "query": "this is the worst service ever, my package never arrived and nobody helps, terrible problem",
+   "intent": "delivery_period",
+   "route": "shipping",
+   "source": NaN,
+   "score": 0.094,
+   "escalated": true,
+   "escalation_reason": "negative tone detected",
+   "conflict_flag": false,
+   "answer": "I'm not fully sure about this one, so I've passed your message to a team member who will reply within one business day. You can also call (555) 010-2377."
+  },
+  {
+   "query": "do you repair antique furniture?",
+   "intent": "place_order",
+   "route": "orders",
+   "source": NaN,
+   "score": 0.212,
+   "escalated": true,
+   "escalation_reason": "unclear request (intent confidence 0.30, no support keywords)",
+   "conflict_flag": false,
+   "answer": "I'm not fully sure about this one, so I've passed your message to a team member who will reply within one business day. You can also call (555) 010-2377."
+  },
+  {
+   "query": "how long does express shipping take",
+   "intent": "delivery_period",
+   "route": "shipping",
+   "source": "SHP-v1",
+   "score": 0.143,
+   "escalated": false,
+   "escalation_reason": NaN,
+   "conflict_flag": false,
+   "answer": "Shipping info: Delivery options: standard shipping takes 3-5 business days and costs $5.99; free on orders over $75. Express shipping takes 1-2 business days for $14.99. You can pick up your order in store for free."
+  }
+ ],
+ "retrieval": {
+  "Keyword overlap (no filter)": {
+   "hit_at_1": 0.6,
+   "hit_at_3": 0.933,
+   "precision_at_3": 0.311,
+   "MRR": 0.767,
+   "stale_top1_rate": 0.367
+  },
+  "TF-IDF, no metadata filter": {
+   "hit_at_1": 0.867,
+   "hit_at_3": 0.967,
+   "precision_at_3": 0.322,
+   "MRR": 0.911,
+   "stale_top1_rate": 0.067
+  },
+  "TF-IDF + filter + routing (ours)": {
+   "hit_at_1": 0.933,
+   "hit_at_3": 0.967,
+   "precision_at_3": 0.322,
+   "MRR": 0.95,
+   "stale_top1_rate": 0.0
+  }
+ },
+ "escalation": {
+  "in_scope_answered_%": 83.3,
+  "in_scope_correct_source_%": 80.0,
+  "out_of_scope_escalated_%": 100.0
+ },
+ "worst_intents": {
+  "change_order": {
+   "precision": 0.854,
+   "recall": 1.0,
+   "f1-score": 0.921
+  },
+  "get_invoice": {
+   "precision": 0.971,
+   "recall": 0.892,
+   "f1-score": 0.93
+  },
+  "cancel_order": {
+   "precision": 1.0,
+   "recall": 0.871,
+   "f1-score": 0.931
+  },
+  "get_refund": {
+   "precision": 1.0,
+   "recall": 0.889,
+   "f1-score": 0.941
+  },
+  "check_refund_policy": {
+   "precision": 0.971,
+   "recall": 0.919,
+   "f1-score": 0.944
+  }
+ },
+ "fails": [
+  [
+   "do you offer free gift wrapping",
+   "PRM-FALL",
+   null,
+   "orders",
+   true
+  ],
+  [
+   "how much is shipping",
+   "SHP-v1",
+   "SHP-ADDR",
+   "shipping",
+   false
+  ],
+  [
+   "can i pick up in store",
+   "SHP-v1",
+   null,
+   "orders",
+   true
+  ],
+  [
+   "do you take paypal",
+   "PAY-v1",
+   null,
+   "account",
+   true
+  ],
+  [
+   "where can i download my invoice",
+   "INV-v1",
+   null,
+   "account",
+   true
+  ],
+  [
+   "what is your phone number",
+   "CON-v1",
+   null,
+   "orders",
+   true
+  ]
+ ],
+ "ocr": [
+  {
+   "ocr_text": "WHITE HANGING HEART T-LIGHT HOLDER",
+   "ocr_price": "$2.95",
+   "ocr_conf": 0.97,
+   "needs_human_review": false,
+   "issues": "ok"
+  },
+  {
+   "ocr_text": "JUMBO BAG RED RETROSPOT",
+   "ocr_price": "$2.O8",
+   "ocr_conf": 0.61,
+   "needs_human_review": true,
+   "issues": "low OCR confidence; malformed price"
+  },
+  {
+   "ocr_text": "REGENCY CAKESTAND 3 TIER",
+   "ocr_price": "$12.75",
+   "ocr_conf": 0.93,
+   "needs_human_review": false,
+   "issues": "ok"
+  },
+  {
+   "ocr_text": "PARTY BUNTING",
+   "ocr_price": "$49.50",
+   "ocr_conf": 0.88,
+   "needs_human_review": true,
+   "issues": "differs from catalog ($4.95)"
+  },
+  {
+   "ocr_text": "LUNCH BAG RED RETROSPOT",
+   "ocr_price": "$1.6",
+   "ocr_conf": 0.72,
+   "needs_human_review": true,
+   "issues": "low OCR confidence; malformed price"
+  }
+ ],
+ "data_source": {
+  "bitext": "real (Hugging Face)",
+  "retail": "real (UCI)"
+ },
+ "n_catalog": 3358,
+ "n_kb": 167,
+ "n_queries": 3866
+}

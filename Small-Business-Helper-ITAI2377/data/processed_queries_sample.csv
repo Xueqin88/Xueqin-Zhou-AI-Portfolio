@@ -1,0 +1,51 @@
+instruction,clean,category,intent
+I cannot afford purchase {{Order Number}},i cannot afford purchase ent_order_number,ORDER,cancel_order
+"I have bought some item, I have to cancel order {{Order Number}}",i have bought some item i have to cancel order ent_order_number,ORDER,cancel_order
+"I do not want this item, cancel order {{Order Number}}",i do not want this item cancel order ent_order_number,ORDER,cancel_order
+I need assistance with canceling purchase {{Order Number}},i need assistance with canceling purchase ent_order_number,ORDER,cancel_order
+were can i cancel purchase {{Order Number}},were can i cancel purchase ent_order_number,ORDER,cancel_order
+want assistance to cancel order {{Order Number}},want assistance to cancel order ent_order_number,ORDER,cancel_order
+I don't know what to do to cancel purchase {{Order Number}},i don t know what to do to cancel purchase ent_order_number,ORDER,cancel_order
+i cannot pay for my last item cancel order {{Order Number}},i cannot pay for my last item cancel order ent_order_number,ORDER,cancel_order
+I want help to cancel purchase {{Order Number}},i want help to cancel purchase ent_order_number,ORDER,cancel_order
+I need help with cancelling purhase {{Order Number}},i need help with cancelling purhase ent_order_number,ORDER,cancel_order
+whag do i need to do to cancel order {{Order Number}},whag do i need to do to cancel order ent_order_number,ORDER,cancel_order
+cancel purchase  {{Order Number}},cancel purchase ent_order_number,ORDER,cancel_order
+help me to cancel purchase {{Order Number}},help me to cancel purchase ent_order_number,ORDER,cancel_order
+"I bought some item, cancel purchase {{Order Number}}",i bought some item cancel purchase ent_order_number,ORDER,cancel_order
+I do not know what to do to cancel purchase {{Order Number}},i do not know what to do to cancel purchase ent_order_number,ORDER,cancel_order
+I need assistancde cancelling order {{Order Number}},i need assistancde cancelling order ent_order_number,ORDER,cancel_order
+how could I cancel purchase {{Order Number}}?,how could i cancel purchase ent_order_number,ORDER,cancel_order
+"I doln't want order {{Order Number}}, can you cancel it?",i doln t want order ent_order_number can you cancel it,ORDER,cancel_order
+want assistance canceling purchase {{Order Number}},want assistance canceling purchase ent_order_number,ORDER,cancel_order
+I need assistance canceling purchase {{Order Number}},i need assistance canceling purchase ent_order_number,ORDER,cancel_order
+where culd i cancel order {{Order Number}},where culd i cancel order ent_order_number,ORDER,cancel_order
+what do I need to do to cancel purchase {{Order Number}}?,what do i need to do to cancel purchase ent_order_number,ORDER,cancel_order
+help me canceling purchase {{Order Number}},help me canceling purchase ent_order_number,ORDER,cancel_order
+"I have got to cancel purchase {{Order Number}}, help me",i have got to cancel purchase ent_order_number help me,ORDER,cancel_order
+i bought some product help me canceling order {{Order Number}},i bought some product help me canceling order ent_order_number,ORDER,cancel_order
+I do not know how I can cancel purchase {{Order Number}},i do not know how i can cancel purchase ent_order_number,ORDER,cancel_order
+canceling purchase {{Order Number}},canceling purchase ent_order_number,ORDER,cancel_order
+need help canceling purchase {{Order Number}},need help canceling purchase ent_order_number,ORDER,cancel_order
+can you help me canceling purchase {{Order Number}}?,can you help me canceling purchase ent_order_number,ORDER,cancel_order
+I want assistance to cancel purchase {{Order Number}},i want assistance to cancel purchase ent_order_number,ORDER,cancel_order
+help cancelling purchase {{Order Number}},help cancelling purchase ent_order_number,ORDER,cancel_order
+i do not know how to cancel purchasw {{Order Number}},i do not know how to cancel purchasw ent_order_number,ORDER,cancel_order
+i do not want purchase {{Order Number}},i do not want purchase ent_order_number,ORDER,cancel_order
+I do not know how to cancel purchase {{Order Number}},i do not know how to cancel purchase ent_order_number,ORDER,cancel_order
+I can't afford purchase {{Order Number}},i can t afford purchase ent_order_number,ORDER,cancel_order
+where do i cancel purchase {{Order Number}},where do i cancel purchase ent_order_number,ORDER,cancel_order
+"I purchased some item, help canceling one of the orders",i purchased some item help canceling one of the orders,ORDER,cancel_order
+"I purchased some product, cancel order {{Order Number}}",i purchased some product cancel order ent_order_number,ORDER,cancel_order
+can you help me to cancel purchase {{Order Number}}?,can you help me to cancel purchase ent_order_number,ORDER,cancel_order
+I need assistance canceling order {{Order Number}},i need assistance canceling order ent_order_number,ORDER,cancel_order
+help to cancel purchase {{Order Number}},help to cancel purchase ent_order_number,ORDER,cancel_order
+what do i need to do to cancel order {{Order Number}},what do i need to do to cancel order ent_order_number,ORDER,cancel_order
+I need helpto cancel order {{Order Number}},i need helpto cancel order ent_order_number,ORDER,cancel_order
+assistance to cancel purchased {{Order Number}},assistance to cancel purchased ent_order_number,ORDER,cancel_order
+i dont know what to do to cancel purchase {{Order Number}},i dont know what to do to cancel purchase ent_order_number,ORDER,cancel_order
+can ya help me cancel order {{Order Number}},can ya help me cancel order ent_order_number,ORDER,cancel_order
+i bought some damn item help to cancep order {{Order Number}},i bought some damn item help to cancep order ent_order_number,ORDER,cancel_order
+would it be possible to cancel purchase {{Order Number}}?,would it be possible to cancel purchase ent_order_number,ORDER,cancel_order
+what do I have to do to cancel purchase {{Order Number}}?,what do i have to do to cancel purchase ent_order_number,ORDER,cancel_order
+i cant afford order {{Order Number}},i cant afford order ent_order_number,ORDER,cancel_order

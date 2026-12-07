@@ -1,0 +1,168 @@
+chunk_id,parent_doc_id,tenant_id,version,category,title,raw_text,created_at,valid_from,valid_until,is_deprecated
+RET-v1,DOC-RETURNS,maple_thread,1,returns,Return policy (2024),Items can be returned within 30 days of purchase for a full refund with receipt. Refunds go back to the original payment method.,2024-01-01,2024-01-01,,False
+RET-v2,DOC-RETURNS,maple_thread,2,returns,Return policy (2026 update),Items can be returned within 14 days of purchase for a full refund with receipt. Sale items are final sale. Refunds go back to the original payment method in 5-7 business days.,2026-03-01,2026-03-01,,False
+HRS-v1,DOC-HOURS,maple_thread,1,hours,Store hours (winter 2025),We are open Monday to Saturday 10am-5pm and closed on Sunday.,2025-01-01,2025-01-01,2025-12-31,True
+HRS-v2,DOC-HOURS,maple_thread,2,hours,Store hours,"We are open Monday to Friday 9am-7pm, Saturday 10am-6pm and Sunday 12pm-5pm. Holiday hours are posted on our website.",2026-01-01,2026-01-01,,False
+PRM-SUMMER,DOC-PROMO-SUMMER,maple_thread,1,promotions,Summer sale,Summer sale: 25% discount on all garden and outdoor items with promo code SUMMER25.,2026-06-01,2026-06-01,2026-08-31,False
+PRM-FALL,DOC-PROMO-FALL,maple_thread,1,promotions,Fall loyalty promo,"Fall promotion (current sale): 10% discount on any order over $50 with promo code FALL10, plus free gift wrapping.",2026-10-01,2026-10-01,2026-11-30,False
+PRM-BF,DOC-PROMO-BF,maple_thread,1,promotions,Black Friday,Black Friday: 40% off storewide with code BF40.,2026-11-27,2026-11-27,2026-11-30,False
+SHP-v1,DOC-SHIP,maple_thread,1,shipping,Shipping options,Delivery options: standard shipping takes 3-5 business days and costs $5.99; free on orders over $75. Express shipping takes 1-2 business days for $14.99. You can pick up your order in store for free.,2026-01-01,2026-01-01,,False
+SHP-ADDR,DOC-SHIP,maple_thread,1,shipping,Changing your shipping address,You can change your shipping address before the order ships by replying to your confirmation email or calling us. After shipping we cannot redirect the package.,2026-01-01,2026-01-01,,False
+PAY-v1,DOC-PAY,maple_thread,1,payment,Payment methods,"Ways to pay: we accept Visa, Mastercard, American Express, PayPal, Apple Pay and cash in store. We do not accept checks.",2026-01-01,2026-01-01,,False
+ORD-CANCEL,DOC-ORDERS,maple_thread,1,orders,Cancelling an order,To cancel an order: orders can be cancelled free of charge within 2 hours of purchase. After that a cancellation fee of $3 applies if the order has not shipped.,2026-01-01,2026-01-01,,False
+ORD-TRACK,DOC-ORDERS,maple_thread,1,orders,Tracking an order,A tracking link is emailed when your order ships. You can also track it on our website under My Orders using your order number.,2026-01-01,2026-01-01,,False
+ORD-PLACE,DOC-ORDERS,maple_thread,1,orders,Placing an order,"You can place an order on our website, by phone, or in the store. Custom gift baskets need 48 hours notice.",2026-01-01,2026-01-01,,False
+ACC-v1,DOC-ACCOUNT,maple_thread,1,account,Account help,Create an account on our website to save addresses and view invoices. Use Forgot Password on the login page to reset your password.,2026-01-01,2026-01-01,,False
+INV-v1,DOC-ACCOUNT,maple_thread,1,account,Invoices,Invoices are emailed after each purchase and can be downloaded from My Orders in your account.,2026-01-01,2026-01-01,,False
+CON-v1,DOC-CONTACT,maple_thread,1,contact,Contact us,Phone number: call us at (555) 010-2377 during store hours or email help@maplethread.example. A team member replies within one business day.,2026-01-01,2026-01-01,,False
+NEWS-v1,DOC-CONTACT,maple_thread,1,contact,Newsletter,Sign up for our newsletter on the website footer to get early access to sales. You can unsubscribe at any time.,2026-01-01,2026-01-01,,False
+PRD-85123A,DOC-CATALOG,maple_thread,1,products,White Hanging Heart T-Light Holder,Product White Hanging Heart T-Light Holder (item 85123A) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-85099B,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Red Retrospot,Product Jumbo Bag Red Retrospot (item 85099B) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22423,DOC-CATALOG,maple_thread,1,products,Regency Cakestand 3 Tier,Product Regency Cakestand 3 Tier (item 22423) costs $12.75. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-47566,DOC-CATALOG,maple_thread,1,products,Party Bunting,Product Party Bunting (item 47566) costs $4.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-20725,DOC-CATALOG,maple_thread,1,products,Lunch Bag Red Retrospot,Product Lunch Bag Red Retrospot (item 20725) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-84879,DOC-CATALOG,maple_thread,1,products,Assorted Colour Bird Ornament,Product Assorted Colour Bird Ornament (item 84879) costs $1.69. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22197,DOC-CATALOG,maple_thread,1,products,Popcorn Holder,Product Popcorn Holder (item 22197) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22457,DOC-CATALOG,maple_thread,1,products,Natural Slate Heart Chalkboard,Product Natural Slate Heart Chalkboard (item 22457) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-20727,DOC-CATALOG,maple_thread,1,products,Lunch Bag Black Skull.,Product Lunch Bag Black Skull. (item 20727) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-23203,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Vintage Doily,Product Jumbo Bag Vintage Doily (item 23203) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-20728,DOC-CATALOG,maple_thread,1,products,Lunch Bag Cars Blue,Product Lunch Bag Cars Blue (item 20728) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22383,DOC-CATALOG,maple_thread,1,products,Lunch Bag Suki Design,Product Lunch Bag Suki Design (item 22383) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22386,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Pink Polkadot,Product Jumbo Bag Pink Polkadot (item 22386) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22086,DOC-CATALOG,maple_thread,1,products,Paper Chain Kit 50'S Christmas,Product Paper Chain Kit 50'S Christmas (item 22086) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22961,DOC-CATALOG,maple_thread,1,products,Jam Making Set Printed,Product Jam Making Set Printed (item 22961) costs $1.45. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22382,DOC-CATALOG,maple_thread,1,products,Lunch Bag Spaceboy Design,Product Lunch Bag Spaceboy Design (item 22382) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21931,DOC-CATALOG,maple_thread,1,products,Jumbo Storage Bag Suki,Product Jumbo Storage Bag Suki (item 21931) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22720,DOC-CATALOG,maple_thread,1,products,Set Of 3 Cake Tins Pantry Design,Product Set Of 3 Cake Tins Pantry Design (item 22720) costs $4.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-21212,DOC-CATALOG,maple_thread,1,products,Pack Of 72 Retrospot Cake Cases,Product Pack Of 72 Retrospot Cake Cases (item 21212) costs $0.55. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-23298,DOC-CATALOG,maple_thread,1,products,Spotty Bunting,Product Spotty Bunting (item 23298) costs $4.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-22699,DOC-CATALOG,maple_thread,1,products,Roses Regency Teacup And Saucer,Product Roses Regency Teacup And Saucer (item 22699) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22469,DOC-CATALOG,maple_thread,1,products,Heart Of Wicker Small,Product Heart Of Wicker Small (item 22469) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22727,DOC-CATALOG,maple_thread,1,products,Alarm Clock Bakelike Red,Product Alarm Clock Bakelike Red (item 22727) costs $3.75. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-23084,DOC-CATALOG,maple_thread,1,products,Rabbit Night Light,Product Rabbit Night Light (item 23084) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-23206,DOC-CATALOG,maple_thread,1,products,Lunch Bag Apple Design,Product Lunch Bag Apple Design (item 23206) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22384,DOC-CATALOG,maple_thread,1,products,Lunch Bag Pink Polkadot,Product Lunch Bag Pink Polkadot (item 22384) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-20724,DOC-CATALOG,maple_thread,1,products,Red Retrospot Charlotte Bag,Product Red Retrospot Charlotte Bag (item 20724) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22077,DOC-CATALOG,maple_thread,1,products,6 Ribbons Rustic Charm,Product 6 Ribbons Rustic Charm (item 22077) costs $1.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22666,DOC-CATALOG,maple_thread,1,products,Recipe Box Pantry Yellow Design,Product Recipe Box Pantry Yellow Design (item 22666) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22960,DOC-CATALOG,maple_thread,1,products,Jam Making Set With Jars,Product Jam Making Set With Jars (item 22960) costs $4.25. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-82494L,DOC-CATALOG,maple_thread,1,products,Wooden Frame Antique White,Product Wooden Frame Antique White (item 82494L) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-20726,DOC-CATALOG,maple_thread,1,products,Lunch Bag Woodland,Product Lunch Bag Woodland (item 20726) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-23209,DOC-CATALOG,maple_thread,1,products,Lunch Bag Vintage Doily,Product Lunch Bag Vintage Doily (item 23209) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22138,DOC-CATALOG,maple_thread,1,products,Baking Set 9 Piece Retrospot,Product Baking Set 9 Piece Retrospot (item 22138) costs $4.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-82482,DOC-CATALOG,maple_thread,1,products,Wooden Picture Frame White Finish,Product Wooden Picture Frame White Finish (item 82482) costs $2.55. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22726,DOC-CATALOG,maple_thread,1,products,Alarm Clock Bakelike Green,Product Alarm Clock Bakelike Green (item 22726) costs $3.75. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-22697,DOC-CATALOG,maple_thread,1,products,Green Regency Teacup And Saucer,Product Green Regency Teacup And Saucer (item 22697) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22178,DOC-CATALOG,maple_thread,1,products,Victorian Glass Hanging T-Light,Product Victorian Glass Hanging T-Light (item 22178) costs $1.25. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-23199,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Apples,Product Jumbo Bag Apples (item 23199) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-23245,DOC-CATALOG,maple_thread,1,products,Set Of 3 Regency Cake Tins,Product Set Of 3 Regency Cake Tins (item 23245) costs $4.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-21080,DOC-CATALOG,maple_thread,1,products,Set/20 Red Retrospot Paper Napkins,Product Set/20 Red Retrospot Paper Napkins (item 21080) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22470,DOC-CATALOG,maple_thread,1,products,Heart Of Wicker Large,Product Heart Of Wicker Large (item 22470) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22111,DOC-CATALOG,maple_thread,1,products,Scottie Dog Hot Water Bottle,Product Scottie Dog Hot Water Bottle (item 22111) costs $4.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-22139,DOC-CATALOG,maple_thread,1,products,Retrospot Tea Set Ceramic 11 Pc,Product Retrospot Tea Set Ceramic 11 Pc (item 22139) costs $4.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-84946,DOC-CATALOG,maple_thread,1,products,Antique Silver T-Light Glass,Product Antique Silver T-Light Glass (item 84946) costs $1.25. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22698,DOC-CATALOG,maple_thread,1,products,Pink Regency Teacup And Saucer,Product Pink Regency Teacup And Saucer (item 22698) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-23301,DOC-CATALOG,maple_thread,1,products,Gardeners Kneeling Pad Keep Calm,Product Gardeners Kneeling Pad Keep Calm (item 23301) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-23201,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Alphabet,Product Jumbo Bag Alphabet (item 23201) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22411,DOC-CATALOG,maple_thread,1,products,Jumbo Shopper Vintage Red Paisley,Product Jumbo Shopper Vintage Red Paisley (item 22411) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21790,DOC-CATALOG,maple_thread,1,products,Vintage Snap Cards,Product Vintage Snap Cards (item 21790) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22993,DOC-CATALOG,maple_thread,1,products,Set Of 4 Pantry Jelly Moulds,Product Set Of 4 Pantry Jelly Moulds (item 22993) costs $1.25. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-21232,DOC-CATALOG,maple_thread,1,products,Strawberry Ceramic Trinket Box,Product Strawberry Ceramic Trinket Box (item 21232) costs $1.25. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22112,DOC-CATALOG,maple_thread,1,products,Chocolate Hot Water Bottle,Product Chocolate Hot Water Bottle (item 22112) costs $4.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-21754,DOC-CATALOG,maple_thread,1,products,Home Building Block Word,Product Home Building Block Word (item 21754) costs $5.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-22630,DOC-CATALOG,maple_thread,1,products,Dolly Girl Lunch Box,Product Dolly Girl Lunch Box (item 22630) costs $1.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-20719,DOC-CATALOG,maple_thread,1,products,Woodland Charlotte Bag,Product Woodland Charlotte Bag (item 20719) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-20914,DOC-CATALOG,maple_thread,1,products,Set/5 Red Retrospot Lid Glass Bowls,Product Set/5 Red Retrospot Lid Glass Bowls (item 20914) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22355,DOC-CATALOG,maple_thread,1,products,Charlotte Bag Suki Design,Product Charlotte Bag Suki Design (item 22355) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-84991,DOC-CATALOG,maple_thread,1,products,60 Teatime Fairy Cake Cases,Product 60 Teatime Fairy Cake Cases (item 84991) costs $0.55. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22907,DOC-CATALOG,maple_thread,1,products,Pack Of 20 Napkins Pantry Design,Product Pack Of 20 Napkins Pantry Design (item 22907) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-21034,DOC-CATALOG,maple_thread,1,products,Rex Cash+Carry Jumbo Shopper,Product Rex Cash+Carry Jumbo Shopper (item 21034) costs $0.95. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22326,DOC-CATALOG,maple_thread,1,products,Round Snack Boxes Set Of4 Woodland,Product Round Snack Boxes Set Of4 Woodland (item 22326) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22722,DOC-CATALOG,maple_thread,1,products,Set Of 6 Spice Tins Pantry Design,Product Set Of 6 Spice Tins Pantry Design (item 22722) costs $3.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-22629,DOC-CATALOG,maple_thread,1,products,Spaceboy Lunch Box,Product Spaceboy Lunch Box (item 22629) costs $1.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-20712,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Woodland Animals,Product Jumbo Bag Woodland Animals (item 20712) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21791,DOC-CATALOG,maple_thread,1,products,Vintage Heads And Tails Card Game,Product Vintage Heads And Tails Card Game (item 21791) costs $1.25. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-21731,DOC-CATALOG,maple_thread,1,products,Red Toadstool Led Night Light,Product Red Toadstool Led Night Light (item 21731) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22558,DOC-CATALOG,maple_thread,1,products,Clothes Pegs Retrospot Pack 24,Product Clothes Pegs Retrospot Pack 24 (item 22558) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-85099C,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Baroque Black White,Product Jumbo Bag Baroque Black White (item 85099C) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-23207,DOC-CATALOG,maple_thread,1,products,Lunch Bag Alphabet Design,Product Lunch Bag Alphabet Design (item 23207) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21181,DOC-CATALOG,maple_thread,1,products,Please One Person Metal Sign,Product Please One Person Metal Sign (item 21181) costs $2.10. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-85099F,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Strawberry,Product Jumbo Bag Strawberry (item 85099F) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22910,DOC-CATALOG,maple_thread,1,products,Paper Chain Kit Vintage Christmas,Product Paper Chain Kit Vintage Christmas (item 22910) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22090,DOC-CATALOG,maple_thread,1,products,Paper Bunting Retrospot,Product Paper Bunting Retrospot (item 22090) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-85152,DOC-CATALOG,maple_thread,1,products,Hand Over The Chocolate Sign,Product Hand Over The Chocolate Sign (item 85152) costs $2.10. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22554,DOC-CATALOG,maple_thread,1,products,Plasters In Tin Woodland Animals,Product Plasters In Tin Woodland Animals (item 22554) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-23344,DOC-CATALOG,maple_thread,1,products,Jumbo Bag 50'S Christmas,Product Jumbo Bag 50'S Christmas (item 23344) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22865,DOC-CATALOG,maple_thread,1,products,Hand Warmer Owl Design,Product Hand Warmer Owl Design (item 22865) costs $2.10. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21977,DOC-CATALOG,maple_thread,1,products,Pack Of 60 Pink Paisley Cake Cases,Product Pack Of 60 Pink Paisley Cake Cases (item 21977) costs $0.55. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-23202,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Vintage Leaf,Product Jumbo Bag Vintage Leaf (item 23202) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-23307,DOC-CATALOG,maple_thread,1,products,Set Of 60 Pantry Design Cake Cases,Product Set Of 60 Pantry Design Cake Cases (item 23307) costs $0.55. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22356,DOC-CATALOG,maple_thread,1,products,Charlotte Bag Pink Polkadot,Product Charlotte Bag Pink Polkadot (item 22356) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22624,DOC-CATALOG,maple_thread,1,products,Ivory Kitchen Scales,Product Ivory Kitchen Scales (item 22624) costs $8.50. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-21929,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Pink Vintage Paisley,Product Jumbo Bag Pink Vintage Paisley (item 21929) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21928,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Scandinavian Blue Paisley,Product Jumbo Bag Scandinavian Blue Paisley (item 21928) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21175,DOC-CATALOG,maple_thread,1,products,Gin + Tonic Diet Metal Sign,Product Gin + Tonic Diet Metal Sign (item 21175) costs $2.55. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-23355,DOC-CATALOG,maple_thread,1,products,Hot Water Bottle Keep Calm,Product Hot Water Bottle Keep Calm (item 23355) costs $4.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-20685,DOC-CATALOG,maple_thread,1,products,Doormat Red Retrospot,Product Doormat Red Retrospot (item 20685) costs $7.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-84378,DOC-CATALOG,maple_thread,1,products,Set Of 3 Heart Cookie Cutters,Product Set Of 3 Heart Cookie Cutters (item 84378) costs $1.45. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-79321,DOC-CATALOG,maple_thread,1,products,Chilli Lights,Product Chilli Lights (item 79321) costs $5.75. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-82484,DOC-CATALOG,maple_thread,1,products,Wood Black Board Ant White Finish,Product Wood Black Board Ant White Finish (item 82484) costs $7.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-22659,DOC-CATALOG,maple_thread,1,products,Lunch Box I Love London,Product Lunch Box I Love London (item 22659) costs $1.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22379,DOC-CATALOG,maple_thread,1,products,Recycling Bag Retrospot,Product Recycling Bag Retrospot (item 22379) costs $2.10. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22662,DOC-CATALOG,maple_thread,1,products,Lunch Bag Dolly Girl Design,Product Lunch Bag Dolly Girl Design (item 22662) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21733,DOC-CATALOG,maple_thread,1,products,Red Hanging Heart T-Light Holder,Product Red Hanging Heart T-Light Holder (item 21733) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22467,DOC-CATALOG,maple_thread,1,products,Gumball Coat Rack,Product Gumball Coat Rack (item 22467) costs $2.55. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-20723,DOC-CATALOG,maple_thread,1,products,Strawberry Charlotte Bag,Product Strawberry Charlotte Bag (item 20723) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-23300,DOC-CATALOG,maple_thread,1,products,Gardeners Kneeling Pad Cup Of Tea,Product Gardeners Kneeling Pad Cup Of Tea (item 23300) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-23321,DOC-CATALOG,maple_thread,1,products,Small White Heart Of Wicker,Product Small White Heart Of Wicker (item 23321) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22966,DOC-CATALOG,maple_thread,1,products,Gingerbread Man Cookie Cutter,Product Gingerbread Man Cookie Cutter (item 22966) costs $1.25. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-23284,DOC-CATALOG,maple_thread,1,products,Doormat Keep Calm And Come In,Product Doormat Keep Calm And Come In (item 23284) costs $7.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-21930,DOC-CATALOG,maple_thread,1,products,Jumbo Storage Bag Skulls,Product Jumbo Storage Bag Skulls (item 21930) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-84978,DOC-CATALOG,maple_thread,1,products,Hanging Heart Jar T-Light Holder,Product Hanging Heart Jar T-Light Holder (item 84978) costs $1.25. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21889,DOC-CATALOG,maple_thread,1,products,Wooden Box Of Dominoes,Product Wooden Box Of Dominoes (item 21889) costs $1.25. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-23208,DOC-CATALOG,maple_thread,1,products,Lunch Bag Vintage Leaf Design,Product Lunch Bag Vintage Leaf Design (item 23208) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22909,DOC-CATALOG,maple_thread,1,products,Set Of 20 Vintage Christmas Napkins,Product Set Of 20 Vintage Christmas Napkins (item 22909) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22866,DOC-CATALOG,maple_thread,1,products,Hand Warmer Scotty Dog Design,Product Hand Warmer Scotty Dog Design (item 22866) costs $2.10. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-20713,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Owls,Product Jumbo Bag Owls (item 20713) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22149,DOC-CATALOG,maple_thread,1,products,Feltcraft 6 Flower Friends,Product Feltcraft 6 Flower Friends (item 22149) costs $2.10. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22553,DOC-CATALOG,maple_thread,1,products,Plasters In Tin Skulls,Product Plasters In Tin Skulls (item 22553) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-20972,DOC-CATALOG,maple_thread,1,products,Pink Cream Felt Craft Trinket Box,Product Pink Cream Felt Craft Trinket Box (item 20972) costs $1.25. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-21914,DOC-CATALOG,maple_thread,1,products,Blue Harmonica In Box,Product Blue Harmonica In Box (item 21914) costs $1.25. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-21915,DOC-CATALOG,maple_thread,1,products,Red Harmonica In Box,Product Red Harmonica In Box (item 21915) costs $1.25. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-21166,DOC-CATALOG,maple_thread,1,products,Cook With Wine Metal Sign,Product Cook With Wine Metal Sign (item 21166) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21559,DOC-CATALOG,maple_thread,1,products,Strawberry Lunch Box With Cutlery,Product Strawberry Lunch Box With Cutlery (item 21559) costs $2.55. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22728,DOC-CATALOG,maple_thread,1,products,Alarm Clock Bakelike Pink,Product Alarm Clock Bakelike Pink (item 22728) costs $3.75. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-22621,DOC-CATALOG,maple_thread,1,products,Traditional Knitting Nancy,Product Traditional Knitting Nancy (item 22621) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22952,DOC-CATALOG,maple_thread,1,products,60 Cake Cases Vintage Christmas,Product 60 Cake Cases Vintage Christmas (item 22952) costs $0.55. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22867,DOC-CATALOG,maple_thread,1,products,Hand Warmer Bird Design,Product Hand Warmer Bird Design (item 22867) costs $2.10. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22835,DOC-CATALOG,maple_thread,1,products,Hot Water Bottle I Am So Poorly,Product Hot Water Bottle I Am So Poorly (item 22835) costs $4.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-82600,DOC-CATALOG,maple_thread,1,products,No Singing Metal Sign,Product No Singing Metal Sign (item 82600) costs $2.10. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-84380,DOC-CATALOG,maple_thread,1,products,Set Of 3 Butterfly Cookie Cutters,Product Set Of 3 Butterfly Cookie Cutters (item 84380) costs $1.25. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22900,DOC-CATALOG,maple_thread,1,products,Set 2 Tea Towels I Love London,Product Set 2 Tea Towels I Love London (item 22900) costs $3.25. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-48194,DOC-CATALOG,maple_thread,1,products,Doormat Hearts,Product Doormat Hearts (item 48194) costs $7.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-82580,DOC-CATALOG,maple_thread,1,products,Bathroom Metal Sign,Product Bathroom Metal Sign (item 82580) costs $0.73. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-23204,DOC-CATALOG,maple_thread,1,products,Charlotte Bag Apples Design,Product Charlotte Bag Apples Design (item 23204) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-82486,DOC-CATALOG,maple_thread,1,products,Wood S/3 Cabinet Ant White Finish,Product Wood S/3 Cabinet Ant White Finish (item 82486) costs $8.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-22595,DOC-CATALOG,maple_thread,1,products,Gingham Heart Decoration,Product Gingham Heart Decoration (item 22595) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-21975,DOC-CATALOG,maple_thread,1,products,Pack Of 60 Dinosaur Cake Cases,Product Pack Of 60 Dinosaur Cake Cases (item 21975) costs $0.55. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22556,DOC-CATALOG,maple_thread,1,products,Plasters In Tin Circus Parade,Product Plasters In Tin Circus Parade (item 22556) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22189,DOC-CATALOG,maple_thread,1,products,Cream Heart Card Holder,Product Cream Heart Card Holder (item 22189) costs $3.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-22804,DOC-CATALOG,maple_thread,1,products,Candleholder Pink Hanging Heart,Product Candleholder Pink Hanging Heart (item 22804) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21213,DOC-CATALOG,maple_thread,1,products,Pack Of 72 Skull Cake Cases,Product Pack Of 72 Skull Cake Cases (item 21213) costs $0.55. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22551,DOC-CATALOG,maple_thread,1,products,Plasters In Tin Spaceboy,Product Plasters In Tin Spaceboy (item 22551) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22385,DOC-CATALOG,maple_thread,1,products,Jumbo Bag Spaceboy Design,Product Jumbo Bag Spaceboy Design (item 22385) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-15036,DOC-CATALOG,maple_thread,1,products,Assorted Colours Silk Fan,Product Assorted Colours Silk Fan (item 15036) costs $0.83. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22625,DOC-CATALOG,maple_thread,1,products,Red Kitchen Scales,Product Red Kitchen Scales (item 22625) costs $8.50. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-22577,DOC-CATALOG,maple_thread,1,products,Wooden Heart Christmas Scandinavian,Product Wooden Heart Christmas Scandinavian (item 22577) costs $0.29. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-84375,DOC-CATALOG,maple_thread,1,products,Set Of 20 Kids Cookie Cutters,Product Set Of 20 Kids Cookie Cutters (item 84375) costs $2.10. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21935,DOC-CATALOG,maple_thread,1,products,Suki Shoulder Bag,Product Suki Shoulder Bag (item 21935) costs $1.65. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21174,DOC-CATALOG,maple_thread,1,products,Pottering In The Shed Metal Sign,Product Pottering In The Shed Metal Sign (item 21174) costs $2.08. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-21755,DOC-CATALOG,maple_thread,1,products,Love Building Block Word,Product Love Building Block Word (item 21755) costs $5.95. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-22219,DOC-CATALOG,maple_thread,1,products,Lovebird Hanging Decoration White,Product Lovebird Hanging Decoration White (item 22219) costs $0.85. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-82583,DOC-CATALOG,maple_thread,1,products,Hot Baths Metal Sign,Product Hot Baths Metal Sign (item 82583) costs $2.10. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22113,DOC-CATALOG,maple_thread,1,products,Grey Heart Hot Water Bottle,Product Grey Heart Hot Water Bottle (item 22113) costs $4.25. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-22328,DOC-CATALOG,maple_thread,1,products,Round Snack Boxes Set Of 4 Fruits,Product Round Snack Boxes Set Of 4 Fruits (item 22328) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-20718,DOC-CATALOG,maple_thread,1,products,Red Retrospot Shopper Bag,Product Red Retrospot Shopper Bag (item 20718) costs $1.25. It is in our budget range.,2026-01-01,2026-01-01,,False
+PRD-22083,DOC-CATALOG,maple_thread,1,products,Paper Chain Kit Retrospot,Product Paper Chain Kit Retrospot (item 22083) costs $2.95. It is in our mid-range range.,2026-01-01,2026-01-01,,False
+PRD-22749,DOC-CATALOG,maple_thread,1,products,Feltcraft Princess Charlotte Doll,Product Feltcraft Princess Charlotte Doll (item 22749) costs $3.75. It is in our premium range.,2026-01-01,2026-01-01,,False
+PRD-48187,DOC-CATALOG,maple_thread,1,products,Doormat New England,Product Doormat New England (item 48187) costs $7.95. It is in our premium range.,2026-01-01,2026-01-01,,False

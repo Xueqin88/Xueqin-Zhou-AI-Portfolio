@@ -1,1 +1,37 @@
-# Xueqin-Zhou-AI-Portfolio
+# Xueqin Zhou, AI Portfolio
+
+I am Xueqin Zhou, a student in the Applied AI and Robotics program at Houston Community College.
+This portfolio shows what I learned and built in ITAI2377.
+
+## GitHub Repository
+
+Repository name: **Xueqin-Zhou-AI-Portfolio**
+
+[Xueqin-Zhou-AI-Portfolio](https://github.com/Xueqin88/Xueqin-Zhou-AI-Portfolio)
+
+## Skills
+
+- Python, Jupyter notebooks, and Google Colab
+- Retrieval and RAG: TF-IDF search, metadata filtering, escalation rules
+- Deep learning data preprocessing: images, text, time series, video, and audio
+- Data cleaning: missing values, duplicates, date formats, leakage checks
+- Testing and evaluation: writing test questions, reading results, fixing errors
+
+## Courses
+
+- **ITAI2377, Applied AI.** This is the course for this portfolio. It covers applied AI
+  projects, data preprocessing for deep learning, data wrangling, and a final group project.
+
+## Featured Projects
+
+1. [Small Business Helper](Small-Business-Helper-ITAI2377) (ITAI2377, group project with
+   Khalida Bestani). A retrieval based assistant for a small shop. It answers shop questions
+   from a small knowledge base. I built the assistant core, the example interactions, and
+   the evaluation.
+2. [Deep Learning Data Preprocessing, Lab 04](Data-Preprocessing-Lab04-ITAI2377)
+   (ITAI2377, Module 04 Preprocessing Data for Deep Learning). I prepared five kinds of
+   data for deep learning: image, text, time series, video, and audio.
+
+## Contact
+
+Contact me through GitHub: https://github.com/Xueqin88

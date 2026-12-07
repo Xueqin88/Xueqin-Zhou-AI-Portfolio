@@ -1,0 +1,64 @@
+# Small Business Helper
+
+ITAI2377 final group project, with Khalida Bestani. I built the assistant core, the example
+interactions, and the evaluation. The full report is FN_KhalidaBestani_AIDataNex_ITAI2377.pdf
+(13 pages).
+
+## Problem Statement
+
+A small shop gets the same kinds of questions again and again: prices, shipping, returns,
+and stock. The shop owner cannot answer every question by hand. This project builds a small
+assistant that answers shop questions from a small knowledge base, so the owner can spend
+time on the shop instead of on repeat questions.
+
+## Approach and Methodology
+
+The assistant is retrieval based. It does not generate answers from nothing. It finds the
+best matching entry in the knowledge base and answers from that entry.
+
+The flow is:
+
+1. Metadata pre-filter. It first narrows the search to entries that match the question type.
+2. TF-IDF cosine retrieval. It ranks the remaining entries by word similarity.
+3. A 0.15 boost for the best matching entry.
+4. Conflict check. If two entries disagree, the assistant says so instead of guessing.
+5. Escalation. If no entry fits well enough, the assistant hands the question to a person.
+
+The knowledge base is shop_kb.csv, with 167 rows of shop questions and answers. The project
+has 7 features and 9 worked examples in the report.
+
+## Results and Evaluation
+
+I tested the assistant with a 30-query benchmark, plus 10 extra test questions I wrote
+myself. The notebook shows the results in results.json. The 10 extra questions tested
+edge cases, such as questions the knowledge base cannot answer, so I could check that
+escalation works.
+
+The notebook in this folder is the corrected final version. It uses the filter first order:
+metadata pre-filter, then TF-IDF retrieval.
+
+## Learning Outcomes
+
+I learned how retrieval works in practice, not just in theory. I learned that the order of
+steps matters: filtering first gives better answers than searching first. I also learned
+how to test my own work with questions I wrote myself, and how to fix errors I found by
+reading the results.
+
+## Requirements and Dependencies
+
+- Python 3
+- Jupyter Notebook or Google Colab
+- scikit-learn (TF-IDF and cosine similarity)
+- pandas
+
+To run it, open SmallBusinessHelper_KhalidaBestani__XueqinZhou_ITAI2377_Final.ipynb in
+Colab or Jupyter and run the cells from top to bottom.
+
+## Sample Data
+
+The sample data is in the data folder:
+
+- data/shop_kb.csv (167 rows): the shop knowledge base.
+- data/processed_catalog_sample.csv (50 rows): a sample of the processed product catalog.
+- data/processed_queries_sample.csv (50 rows): a sample of processed user questions.
+- results.json: the evaluation results.
