@@ -41,12 +41,15 @@ Through this project, I learned that building an AI assistant involves more than
 ## Requirements and Dependencies
 
 - Python 3
-- Jupyter Notebook or Google Colab
-- scikit-learn (TF-IDF and cosine similarity)
+- Google Colab or Jupyter Notebook
 - pandas
+- numpy
+- scikit-learn
+- matplotlib
+- scipy
+- openpyxl
 
-To run it, open SmallBusinessHelper_KhalidaBestani__XueqinZhou_ITAI2377_Final.ipynb in
-Colab or Jupyter and run the cells from top to bottom.
+To run the project, open the Jupyter Notebook in Google Colab and run the cells from top to bottom. The required libraries are preinstalled in Google Colab.
 
 ## Sample Data
 
