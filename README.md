@@ -20,7 +20,19 @@ Repository name: **Xueqin-Zhou-AI-Portfolio**
 
 ## Courses
 
-- **ITAI 2377, Data Science Artificial Intelligence.** This is the course for this portfolio. It covers Module 01 Data Science Across AI Paradigms, Module 02 AI Data Taxonomy, Sources and Infrastructure, Module 03 Data Processing for Machine Learning, Module 04 Preprocessing Data for Deep Learning, Module 05 Data Preprocessing for Generative AI, Module 06 Feature Engineering, Module 07 Vectorization and Embeddings, and Module 08 Optimization and Regularization, Module 09 Advanced Neural Network Data Handling, Module 10 Enterprise Data Pipelines, and Module 11 Cloud Platforms for AI.
+### ITAI 2377 – Data Science Artificial Intelligence
+
+Studied the fundamentals of data science and artificial intelligence, including:
+
+- Data types, data sources, and data infrastructure
+- Data preprocessing for machine learning and deep learning
+- Data preprocessing for generative AI
+- Feature engineering, vectorization, and embeddings
+- Optimization and regularization
+- Neural network data handling
+- Enterprise data pipelines and cloud platforms for AI
+
+This course provided practical learning experiences through projects involving AI applications, data quality analysis, and data preprocessing.
 
 ## Featured Projects
 
