@@ -28,7 +28,7 @@ Repository name: **Xueqin-Zhou-AI-Portfolio**
    from a small knowledge base. I built the assistant core, the example interactions, and
    the evaluation.
 2. [Deep Learning Data Preprocessing, Lab 04](Data-Preprocessing-Lab04-ITAI2377)
-   (ITAI2377, Module 04 Preprocessing Data for Deep Learning). I prepared five kinds of
+   (ITAI2377, Lab 04). I prepared five kinds of
    data for deep learning: image, text, time series, video, and audio.
 
 ## Contact
