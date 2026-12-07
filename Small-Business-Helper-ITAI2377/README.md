@@ -29,10 +29,7 @@ has 7 features and 9 worked examples in the report.
 
 ## Results and Evaluation
 
-I tested the assistant with a 30-query benchmark, plus 10 extra test questions I wrote
-myself. The notebook shows the results in results.json. The 10 extra questions tested
-edge cases, such as questions the knowledge base cannot answer, so I could check that
-escalation works.
+As a group, we tested the assistant using 30 benchmark questions and 10 additional questions. Some asked the same things in different ways, while others were new questions. This helped us see how well the assistant handled different questions and what happened when it couldn't find an answer in the knowledge base. The notebook shows the results in results.json.
 
 The notebook in this folder is the corrected final version. It uses the filter first order:
 metadata pre-filter, then TF-IDF retrieval.
